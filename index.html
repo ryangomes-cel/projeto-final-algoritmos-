@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz de Perguntas</title>
+    <style>
+        body {
+            font-family: Italic;
+            background: #0c1336;
+            padding: 20px;
+        }
+        .quiz-container {
+            background: #e0cfcf;
+            padding: 30px;
+            max-width: 600px;
+            margin:auto; 
+            border-radius: 20px;
+        }
+        button {
+            margin-top: 20px;
+            padding: 15px;
+            border-radius : 10px;
+            font-size: 15px;
+            cursor: pointer;
+            transition: transform 0.1s ease, box-shadow 0.1s ease;
+        }
+        button:active{
+            transform: scale(0.95);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2) inset;
+            
+                
+            }
+
+        
+    </style>
+    
+</head>
+<body>
+
+<div class="quiz-container">
+    <h2 id="pergunta"></h2>
+    <form id="formRespostas"></form>
+    <button onclick="proximaPergunta()">Responder</button>
+    <p id="resultado"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
